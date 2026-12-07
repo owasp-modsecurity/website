@@ -30,7 +30,7 @@
     "start:with-search": "hugo --baseURL=/ && ./node_modules/.bin/pagefind --site 'public' --output-subdir '../static/pagefind' && npm run start"
   },
   "dependencies": {
-    "autoprefixer": "^10.7.0",
+    "autoprefixer": "^10.7.1",
     "hugo-extended": "^0.170.1",
     "postcss": ">=8.5.33",
     "postcss-cli": "^12.0.0"
